@@ -1,0 +1,5 @@
+name: "wechat_clawbot_bridge"
+title: "微信 ClawBot 桥接"
+description: "触发词「帮我接微信 ClawBot」。通过官方 ClawBot 把 Muse 接进个人微信：能聊天、能推送、只认号主。"
+category: "Work and knowledge"
+include_in_prompt: true
